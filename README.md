@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="docs/media/panelium-login.webp" alt="Panelium login screen. One Panel To Free Them All! یک پنل برای آزادی همه ی آنها!" width="100%">
+  <img src="docs/media/panelium-login-header.svg" alt="Panelium login screen. One Panel To Free Them All! یک پنل برای آزادی همه ی آنها!" width="100%">
 </p>
 
 <p align="center">
@@ -21,9 +21,9 @@
 
 ## Introduction
 
-Panelium was built by an Iranian developer and is free for everyone to use. It brings OpenVPN, WireGuard, V2Ray/Xray, L2TP/IPsec and SSTP into one administration panel.
+Panelium was built by an Iranian developer. **Everyone is free to use this project at any level.**
 
-Manage client accounts and connection profiles, enforce account and protocol limits, and configure routing and DNS policy. The subscription page gives users access to their own profiles and usage information.
+Panelium brings OpenVPN, WireGuard, V2Ray/Xray, L2TP/IPsec and SSTP into one administration panel. Administrators can manage accounts, quotas, active connections, routing and DNS policies. Users can access their own configurations and usage information on the subscription page.
 
 ## Install on Ubuntu 26.04 amd64
 
