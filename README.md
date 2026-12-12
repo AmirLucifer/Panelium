@@ -7,7 +7,7 @@
   <img src="https://img.shields.io/badge/backend-Rust-9b4e29?logo=rust" alt="Rust backend">
   <img src="https://img.shields.io/badge/platform-Ubuntu%2026.04%20amd64-12365e?logo=ubuntu" alt="Ubuntu 26.04 amd64">
   <a href="#offline-installation"><img src="https://img.shields.io/badge/install-offline-137b72" alt="Offline installation available"></a>
-  <a href="LICENSE.md"><img src="https://img.shields.io/badge/license-usage%20terms-526580" alt="Project usage terms"></a>
+  <a href="LICENSE"><img src="https://img.shields.io/badge/license-MIT-526580" alt="MIT License"></a>
 </p>
 
 <p align="center">
@@ -43,6 +43,7 @@ Each release also includes `SHA256SUMS` for verifying the two downloads. See [re
 
 ## Project policies
 
-- [License and third-party notices](LICENSE.md)
+- [MIT License](LICENSE) for Panelium-owned software and documentation
+- [Third-party notices](THIRD_PARTY_NOTICES.md)
 - [Security and vulnerability reporting](SECURITY.md)
 - [Accessibility and feedback](ACCESSIBILITY.md)

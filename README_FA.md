@@ -30,6 +30,7 @@ curl -fL --retry 3 -O https://github.com/AmirLucifer/Panelium/releases/download/
 
 ## سیاست‌های پروژه
 
-- [مجوز استفاده و اطلاعیه‌های اجزای ثالث](LICENSE.md)
+- [مجوز MIT](LICENSE) برای کد و مستندات متعلق به پنلیوم
+- [اطلاعیه‌های اجزای ثالث](THIRD_PARTY_NOTICES.md)
 - [امنیت و گزارش آسیب‌پذیری](SECURITY.md)
 - [دسترس‌پذیری و ثبت بازخورد](ACCESSIBILITY.md)
