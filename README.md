@@ -1,15 +1,48 @@
+<p align="center">
+  <img src="docs/media/panelium-login.webp" alt="Panelium login screen. One Panel To Free Them All! یک پنل برای آزادی همه ی آنها!" width="100%">
+</p>
+
+<p align="center">
+  <a href="https://github.com/AmirLucifer/Panelium/releases/latest"><img src="https://img.shields.io/github/v/release/AmirLucifer/Panelium?label=release&amp;color=2276d2" alt="Latest Panelium release"></a>
+  <img src="https://img.shields.io/badge/backend-Rust-9b4e29?logo=rust" alt="Rust backend">
+  <img src="https://img.shields.io/badge/platform-Ubuntu%2026.04%20amd64-12365e?logo=ubuntu" alt="Ubuntu 26.04 amd64">
+  <a href="#offline-installation"><img src="https://img.shields.io/badge/install-offline-137b72" alt="Offline installation available"></a>
+  <a href="LICENSE.md"><img src="https://img.shields.io/badge/license-usage%20terms-526580" alt="Project usage terms"></a>
+</p>
+
+<p align="center">
+  <strong>English</strong> · <a href="README_FA.md">فارسی</a> ·
+  <a href="#install-on-ubuntu-2604-amd64">Install</a> ·
+  <a href="https://github.com/AmirLucifer/Panelium/releases">Releases</a> ·
+  <a href="SECURITY.md">Security</a> · <a href="ACCESSIBILITY.md">Accessibility</a>
+</p>
+
 # Panelium
 
-Panelium is an all-in-one VPN administration panel for OpenVPN, WireGuard, V2Ray/Xray, L2TP/IPsec, and SSTP.
+## Introduction
+
+Panelium was built by an Iranian developer and is free for everyone to use. It brings OpenVPN, WireGuard, V2Ray/Xray, L2TP/IPsec and SSTP into one administration panel.
+
+Manage client accounts and connection profiles, enforce account and protocol limits, and configure routing and DNS policy. The subscription page gives users access to their own profiles and usage information.
 
 ## Install on Ubuntu 26.04 amd64
+
+The published one-line installer below is pinned to its original release. For the current build, get both files from [the latest release](https://github.com/AmirLucifer/Panelium/releases/latest).
 
 ```sh
 curl -fL --retry 3 -O https://github.com/AmirLucifer/Panelium/releases/download/v1.0.0/install.sh -O https://github.com/AmirLucifer/Panelium/releases/download/v1.0.0/panelium && chmod +x install.sh panelium && sudo bash install.sh
 ```
 
-For offline installation, download `install.sh` and `panelium` on a connected machine and copy them to the same directory on the server. From that directory, run `chmod +x install.sh panelium && sudo ./install.sh install`.
+### Offline installation
 
-The repository also tracks the binary using Git LFS. The release downloads provide the executable directly.
+1. Download `install.sh` and `panelium` from the same release on a connected machine.
+2. Copy both files into the same directory on the Ubuntu server. The executable contains its installation payload.
+3. From that directory, run `chmod +x install.sh panelium && sudo ./install.sh install`.
 
-[Panelium v1.0.0 release](https://github.com/AmirLucifer/Panelium/releases/tag/v1.0.0)
+Each release also includes `SHA256SUMS` for verifying the two downloads. See [release notes](https://github.com/AmirLucifer/Panelium/releases) for version-specific changes.
+
+## Project policies
+
+- [License and third-party notices](LICENSE.md)
+- [Security and vulnerability reporting](SECURITY.md)
+- [Accessibility and feedback](ACCESSIBILITY.md)
